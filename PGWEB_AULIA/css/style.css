@@ -1,0 +1,21 @@
+:root{--red-deep:#7f1d1d;--red:#b91c1c;--yellow:#facc15;--cream:#fffbeb;--ink:#2a1a14}
+body{font-family:"IBM Plex Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+.navbar{background:var(--red-deep);border-bottom:3px solid var(--yellow)}
+.navbar .nav-link{color:#fde8e8}.navbar .nav-link.active,.navbar .nav-link:hover{color:var(--yellow)}
+.hero{position:relative;overflow:hidden;color:#fff;padding:4.5rem 0 4rem;
+  background:linear-gradient(135deg,var(--red-deep) 0%,var(--red) 100%);border-bottom:6px solid var(--yellow)}
+.hero h1{font-weight:700;max-width:22ch;line-height:1.15;font-size:clamp(1.9rem,4vw,2.8rem)}
+.hero p.tagline{font-size:1.25rem;font-weight:600;color:var(--yellow)}
+.hero p{max-width:60ch;color:#fde8e8}
+.hero-img{width:100%;border:4px solid var(--yellow);border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.pembuat{display:inline-block;border-left:4px solid var(--yellow);padding:.2rem 0 .2rem .8rem;margin-bottom:1.5rem}
+.pembuat b{display:block;font-size:1.05rem}.pembuat span{color:#fde8e8;font-size:.9rem}
+.btn-kuning{background:var(--yellow);color:var(--red-deep);font-weight:600;border:0}
+.btn-kuning:hover{background:#fde047;color:var(--red-deep)}
+.stat{font-size:2.4rem;font-weight:700;color:var(--red)}
+.judul{border-left:5px solid var(--yellow);padding-left:.7rem;font-weight:700;color:var(--red-deep)}
+.kartu{background:#fff;border:1px solid #f3e3b0;border-top:4px solid var(--yellow);border-radius:6px;padding:1.5rem}
+#map{height:calc(100vh - 112px);width:100%}
+.legend{background:#fff;padding:8px 10px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.3);line-height:1.5}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px}
+.badge-jenis{color:#fff;padding:.25em .6em;border-radius:4px;font-size:.8rem}
